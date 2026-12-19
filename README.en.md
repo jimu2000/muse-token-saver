@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-**Version: v1.5.0** · [中文](README.md) · Contact: rrn@muse.ai
+**Version: v1.6.0** · [中文](README.md) · Contact: rrn@muse.ai
 
 ## Measured waste (not estimates)
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.6.0
+
+- Rounds 3/5/7/9/10: context budget, output-cap, template reliability, schedule audit, re-measure; audits must return patches.
+
 ## v1.5.0
 
 - Adopted Gemini+GPT review: budget circuit breaker, wake admission + task_key dedup, event channel with reconciliation, tool-output slimming, cache-friendly routing, template reliability.
