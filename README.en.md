@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-**Version: v1.1.0** · [中文](README.md) · Contact: rrn@muse.ai
+**Version: v1.2.0** · [中文](README.md) · Contact: rrn@muse.ai
 
 ## Measured waste (not estimates)
 
@@ -41,7 +41,8 @@ This playbook stacks with all of them.
 6. **Script judges first**: file size, process alive, API status, version, quota — wake only past thresholds.
 7. **Read codes yourself**: email codes/PINs fetched and filled by the agent, never relayed through the owner.
 8. **Delegate by cost**: frame coding/audit tasks for Gemini Pro / GPT, agent verifies; anything a scheduled script can do runs at zero token cost. See `docs/task-framework.md`.
-9. **Never save on judgment**: save on patrol and prefiltering, not on reasoning or reply quality.
+9. **Reuse first**: find a GitHub project that substitutes; if features are missing, have GPT/Gemini fix and complete it; after delivery, both run a security audit, then you verify before deploying.
+10. **Never save on judgment**: save on patrol and prefiltering, not on reasoning or reply quality.
 
 ## Decision order for any new task
 

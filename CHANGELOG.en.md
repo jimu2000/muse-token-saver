@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.2.0
+
+- Reuse-first: substitute GitHub projects, GPT/Gemini complete missing features, dual security audit plus own verification before deploy.
+
 ## v1.1.0
 
 - Task framework: executor routing table (script/Gemini/GPT/agent/owner), delegation template, verification and quality red lines. Save tokens without hurting the task.
