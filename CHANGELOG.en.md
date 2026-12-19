@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.5.0
+
+- Adopted Gemini+GPT review: budget circuit breaker, wake admission + task_key dedup, event channel with reconciliation, tool-output slimming, cache-friendly routing, template reliability.
+
 ## v1.4.0
 
 - Each rule section now states why, how, and how to verify; cost ledger adds root causes.
