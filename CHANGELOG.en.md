@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.4.0
+
+- Each rule section now states why, how, and how to verify; cost ledger adds root causes.
+
 ## v1.3.0
 
 - Detailed rules doc: decision order, routing, framework, substitute evaluation, script standards, wake rules, dual-audit checklist, red lines, cost ledger.
