@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.3.0
+
+- Detailed rules doc: decision order, routing, framework, substitute evaluation, script standards, wake rules, dual-audit checklist, red lines, cost ledger.
+
 ## v1.2.0
 
 - Reuse-first: substitute GitHub projects, GPT/Gemini complete missing features, dual security audit plus own verification before deploy.
