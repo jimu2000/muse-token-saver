@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.1.0
+
+- Task framework: executor routing table (script/Gemini/GPT/agent/owner), delegation template, verification and quality red lines. Save tokens without hurting the task.
+
 ## v1.0.0
 
 - First release: measured waste numbers, GitHub survey of alternatives, eight rules, task decision order, template scripts (poll prefilter / wake coalescing / token measurement), detailed lessons. Bilingual.

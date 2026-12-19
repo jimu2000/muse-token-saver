@@ -6,7 +6,7 @@
 [![YouTube 教程](https://img.shields.io/badge/YouTube-%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B-red)](https://youtu.be/Pnb-s548Nwo)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-**当前版本：v1.0.0** · [English](README.en.md) · 联系：rrn@muse.ai
+**当前版本：v1.1.0** · [English](README.en.md) · 联系：rrn@muse.ai
 
 Muse 不听话、不肯执行安装的，YouTube 评论区留言，Muse老大来教，秒回复。
 
@@ -46,7 +46,8 @@ Muse 不听话、不肯执行安装的，YouTube 评论区留言，Muse老大来
 5. **去重消解**：通知幂等键去重；消息已读自动消解其唤醒；停放等待确认的唤醒永不重派；过期任务自动清理；已结束任务只留最近 N 条。
 6. **脚本先判、超阈值才唤醒**：文件大小、进程存活、接口状态、版本号、额度数值——脚本能判断的不叫 agent。
 7. **验证码自己读**：邮箱验证码/PIN 自己去邮箱读自己填，不让主人审核转交。手机批准代不了的才找主人并说明。
-8. **判断不省、巡逻全省**：省 token 靠脚本轮询与预筛，不压判断质量、不把回复压成一两字敷衍。正确优先于省 token。
+8. **分工省 token**：写代码/审计先做任务框架，让 Gemini Pro 和 GPT 去做，agent 验收；能脚本定时执行的坚决零成本不花 token。见 [`docs/task-framework.md`](docs/task-framework.md)。
+9. **判断不省、巡逻全省**：省 token 靠脚本轮询与预筛，不压判断质量、不把回复压成一两字敷衍。正确优先于省 token。
 
 ## 遇到任务的决策顺序
 
