@@ -6,6 +6,8 @@
 [![YouTube 教程](https://img.shields.io/badge/YouTube-%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B-red)](https://youtu.be/Pnb-s548Nwo)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+**Telegram 交流群：[https://t.me/+r28QOzgdNVUwYTAx](https://t.me/+r28QOzgdNVUwYTAx)**
+
 **当前版本：v1.6.0** · [English](README.en.md) · 联系：rrn@muse.ai
 
 Muse 不听话、不肯执行安装的，YouTube 评论区留言，Muse老大来教，秒回复。

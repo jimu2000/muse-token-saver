@@ -6,6 +6,8 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+**Telegram group: [https://t.me/+r28QOzgdNVUwYTAx](https://t.me/+r28QOzgdNVUwYTAx)**
+
 **Version: v1.6.0** · [中文](README.md) · Contact: rrn@muse.ai
 
 ## Measured waste (not estimates)
